@@ -23,6 +23,13 @@ You can also click **Load sample deal (NordicGrid)** inside the **PactLine** Jir
 - [NordicGrid-Security-Questionnaire.xlsx](./sample-deal/NordicGrid-Security-Questionnaire.xlsx) - 7-question sample security workbook for `jira:issuePanel` Deal Desk testing.
 - [NordicGrid-SOW.md](./sample-deal/NordicGrid-SOW.md) - Sample Statement of Work with deliverables, exclusions (`SOW §4.2` NetSuite sync, `$230/hr`), security rules (`Q#14` EU-only residency), and rate card.
 
+## Policy & Support Docs
+
+- [Privacy Policy](./PRIVACY.md)
+- [Terms of Use](./TERMS.md)
+- [Security Architecture](./SECURITY.md)
+- [Support](./SUPPORT.md)
+
 ## License
 
 The `SKILL.md` files and sample test fixtures in this repository are licensed under the MIT License ([LICENSE](./LICENSE)). The PactLine Forge application is proprietary software, Copyright (c) 2026 Culton Ochieng Okoth.
