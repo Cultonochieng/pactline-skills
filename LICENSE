@@ -1,0 +1,27 @@
+MIT License (Companion Skills & Sample Test Data Only)
+
+Copyright (c) 2026 Culton Ochieng Okoth
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of the skill definition files (`skills/**/SKILL.md`), sample test files
+(`sample-deal/*`), and documentation in this repository (the "Companion Kit"),
+to deal in the Companion Kit without restriction, including without limitation
+the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or
+sell copies of the Companion Kit, and to permit persons to whom the Companion Kit
+is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Companion Kit.
+
+Note: This license covers ONLY the Companion Kit files in this repository.
+The PactLine Atlassian Forge application itself is proprietary software
+(Copyright (c) 2026 Culton Ochieng Okoth. All Rights Reserved.) and is not
+distributed under an open-source license.
+
+THE COMPANION KIT IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE COMPANION KIT OR THE USE OR OTHER DEALINGS IN
+THE COMPANION KIT.
